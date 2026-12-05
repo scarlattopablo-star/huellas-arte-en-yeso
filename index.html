@@ -212,6 +212,33 @@ header>*{pointer-events:auto}
 .extra p{font-size:.9rem;line-height:1.4;opacity:.8}
 .nota-cat{margin-top:26px;font-size:.95rem;color:var(--tinta-2)}
 .nota-cat a{color:var(--celeste-hondo);font-weight:700;text-decoration:underline}
+/* Art Box */
+.ab-top{display:grid;grid-template-columns:1fr minmax(240px,360px);gap:clamp(24px,5vw,70px);align-items:center;margin-bottom:54px}
+.ab-top h2{margin-bottom:22px}
+.ab-intro{font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.45;max-width:46ch;color:var(--tinta-2)}
+.ab-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ab-chips li{border:2px solid var(--tinta);border-radius:999px;padding:.4rem .95rem;font-weight:700;font-size:.92rem}
+.ab-foto{position:relative;transform:rotate(3deg)}
+.ab-foto.sube{transform:translateY(50px) rotate(3deg)}
+.ab-foto.sube.in{transform:rotate(3deg)}
+.ab-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 40px 60px -35px rgba(22,34,43,.55)}
+.ab-foto figcaption{position:absolute;left:-14px;bottom:22px;background:var(--celeste);color:#fff;font-size:1.5rem;line-height:1;padding:.5rem 1rem;border-radius:999px;transform:rotate(-7deg)}
+.ab-form{display:flex;flex-direction:column;gap:14px;margin-top:10px}
+.ab-form small{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#AFC0CB}
+.ab-op{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ab-op label{position:relative;cursor:pointer}
+.ab-op input{position:absolute;opacity:0;inset:0}
+.ab-op span{display:block;padding:.5rem .95rem;border-radius:999px;border:1.5px solid rgba(245,241,234,.35);font-size:.92rem;font-weight:700;transition:background .25s,color .25s}
+.ab-op input:checked+span{background:var(--yeso);color:var(--tinta);border-color:var(--yeso)}
+.ab-op input:focus-visible+span{outline:2px solid var(--celeste);outline-offset:2px}
+#ab-nombre{font:inherit;font-size:1.2rem;font-weight:700;background:transparent;border:0;border-bottom:2px solid rgba(245,241,234,.4);color:inherit;padding:.55rem 0;width:100%;border-radius:0}
+#ab-nombre::placeholder{color:#8FA3B0;font-weight:500}
+#ab-nombre:focus{outline:0;border-color:var(--celeste)}
+.ab-sec .etq{color:var(--tinta)}
+.ab-inc{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--celeste-hondo);line-height:1.3}
+.ab-sec .extras{grid-template-columns:repeat(3,1fr)}
+@media(max-width:820px){.ab-top{grid-template-columns:1fr}.ab-foto{max-width:300px;margin:0 auto}}
+@media(max-width:680px){.ab-sec .extras{grid-template-columns:1fr}}
 .prod.estrella .fuego{left:calc(52% - 124px);right:auto;top:22px}
 @media(max-width:1060px){.productos{grid-template-columns:1fr 1fr}.prod.estrella{grid-column:span 2}.extras{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:680px){.productos{grid-template-columns:1fr}.prod.estrella{grid-column:auto;flex-direction:column}.prod.estrella .slides{width:100%;min-height:0;aspect-ratio:4/5}.prod.estrella .info{padding:26px 24px}.extras{grid-template-columns:1fr 1fr}.fuego{width:86px;height:86px;font-size:.72rem}.prod.estrella .fuego{left:auto;right:18px;top:18px}}
@@ -292,7 +319,8 @@ header>*{pointer-events:auto}
 .t-arma::before{background:linear-gradient(180deg,rgba(47,143,179,0) 25%,rgba(47,143,179,.92) 100%)}
 .t-arma img{object-position:50% 45%}
 .t-arma b{font-size:clamp(2rem,3vw,2.8rem)}
-.t-tathi{grid-column:span 2;grid-row:auto}
+.t-tathi{grid-row:auto}
+.t-art img{object-position:50% 30%}
 .t-taller img{object-position:50% 60%}
 /* nuestro taller */
 .taller-sec .tit{font-size:clamp(2.6rem,6vw,5rem);font-weight:300;letter-spacing:-.05em;line-height:.95;margin:14px 0 18px}
@@ -304,7 +332,7 @@ header>*{pointer-events:auto}
 .taller-fotos img{width:100%;height:100%;object-fit:cover;display:block}
 .taller-fotos figcaption{font-family:"Caveat";font-size:1.7rem;margin-top:12px;color:var(--celeste-hondo);text-align:center}
 @media(max-width:820px){.taller-fotos{grid-template-columns:1fr;gap:30px}.taller-fotos figure:nth-child(2){margin-top:0}}
-@media(max-width:860px){.tiles{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.t-cuadros{grid-column:span 2;grid-row:span 2}.t-tathi,.t-taller{grid-column:span 2}.tile{padding:16px}.tile b{font-size:1.1rem;line-height:1.05}.t-cuadros b,.t-tathi b{font-size:1.7rem;line-height:.95}.tile small{display:none}.tile i{width:38px;height:38px;font-size:1.1rem}}
+@media(max-width:860px){.tiles{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.t-cuadros{grid-column:span 2;grid-row:span 2}.t-art{grid-column:span 2}.tile{padding:16px}.tile b{font-size:1.1rem;line-height:1.05}.t-cuadros b,.t-art b{font-size:1.7rem;line-height:.95}.tile small{display:none}.tile i{width:38px;height:38px;font-size:1.1rem}}
 .navpie{padding:50px 0 70px;background:var(--yeso)}
 .navpie .wrap{display:flex;justify-content:space-between;align-items:stretch;gap:14px}
 .np-volver{display:flex;align-items:center;padding:0 1.6rem;border:2px solid var(--tinta);border-radius:999px;font-weight:700}
@@ -639,6 +667,7 @@ header>*{pointer-events:auto}
   <nav class="pill">
     <a href="#/cuadros" data-ir="cuadros">Cuadros</a>
     <a href="#/esculturas" data-ir="esculturas">Esculturas</a>
+    <a href="#/artbox" data-ir="artbox">Art Box</a>
     <a href="#/trabajos" data-ir="trabajos">Trabajos</a>
     <a href="#/como" data-ir="como">Cómo lo hacemos</a>
     <a href="#/taller" data-ir="taller">Nuestro taller</a>
@@ -686,8 +715,9 @@ header>*{pointer-events:auto}
       <a class="tile sube" href="#/trabajos"><img src="img/cat/giannina-isabella.jpg" alt="" loading="lazy"><span class="n">03</span><span class="tx"><b>Nuestras creaciones</b><small>Familias que ya guardaron su huella</small></span><i>→</i></a>
       <a class="tile sube" href="#/como"><video autoplay muted loop playsinline preload="metadata" poster="img/cat/toma-maldonado-poster.jpg" aria-hidden="true"><source src="video/toma-maldonado.mp4" type="video/mp4"></video><span class="n">04</span><span class="tx"><b>Cómo lo hacemos</b><small>Mirá cómo es la toma: 15 minutos, en brazos de mamá</small></span><i>→</i></a>
       <a class="tile t-arma sube" href="#/arma"><img src="img/cat/colores-v2.jpg" alt="" loading="lazy"><span class="n">05</span><span class="tx"><b>Creá el tuyo</b><small>Probá tu cuadro en 10 segundos</small></span><i>→</i></a>
-      <a class="tile t-taller sube" href="#/taller"><img src="img/cat/taller-1-desmolde.jpg" alt="" loading="lazy"><span class="n">06</span><span class="tx"><b>Nuestro taller</b><small>Así nace cada pieza</small></span><i>→</i></a>
-      <a class="tile t-tathi sube" href="#/tathiana"><img src="img/cat/tathiana.jpg" alt="" loading="lazy"><span class="n">07</span><span class="tx"><b>Detrás de Huellas</b><small>Cada pieza, hecha con amor</small></span><i>→</i></a>
+      <a class="tile t-art sube" href="#/artbox"><img src="img/cat/artbox-autitos.jpg" alt="" loading="lazy"><span class="n">06</span><span class="tx"><em>Nuevo</em><b>Art Box</b><small>Kits de yeso para pintar: pequeños artistas en acción</small></span><i>→</i></a>
+      <a class="tile t-taller sube" href="#/taller"><img src="img/cat/taller-1-desmolde.jpg" alt="" loading="lazy"><span class="n">07</span><span class="tx"><b>Nuestro taller</b><small>Así nace cada pieza</small></span><i>→</i></a>
+      <a class="tile t-tathi sube" href="#/tathiana"><img src="img/cat/tathiana.jpg" alt="" loading="lazy"><span class="n">08</span><span class="tx"><b>Detrás de Huellas</b><small>Cada pieza, hecha con amor</small></span><i>→</i></a>
     </div>
   </div>
 </section>
@@ -962,6 +992,88 @@ header>*{pointer-events:auto}
       </div>
     </div>
 
+  </div>
+</section>
+<nav class="navpie"><div class="wrap">
+  <a href="#/inicio" class="np-volver">← Inicio</a>
+  <a href="#/artbox" class="np-sig"><small>Siguiente</small><b>Art Box →</b></a>
+</div></nav>
+</div>
+<div class="vista" hidden data-vista="artbox" data-titulo="Art Box · kits para pintar">
+<!-- ART BOX -->
+<section class="catalogo ab-sec">
+  <div class="wrap">
+    <div class="ab-top">
+      <div>
+        <span class="kicker" style="color:var(--celeste-hondo)">Art Box · kits de yeso para pintar</span>
+        <h2 class="sube">Pequeños<br><span class="serif">artistas.</span></h2>
+        <p class="ab-intro sube">Figuras de yeso listas para pintar, con sus pinturas y su pincel. Abrís la caja y empieza la diversión: una tarde de arte para hacer solos o en familia, y una obra pintada por ellos para guardar.</p>
+        <ul class="ab-chips sube"><li>🤍 Figuras de yeso</li><li>🎨 Pinturas de colores</li><li>🖌 Pincel</li><li>🎁 Lista para regalar</li></ul>
+      </div>
+      <figure class="ab-foto sube"><img src="img/cat/artbox-autitos-2.jpg" alt="Autitos de yeso para pintar con pinturas y pincel, sobre una mesa frente al mar" loading="lazy"><figcaption class="mano">todo listo para crear</figcaption></figure>
+    </div>
+
+    <div class="productos">
+      <article class="prod estrella sube">
+        <div class="slides"><span class="etq">Animalitos · Dinosaurios · Mar</span>
+          <img src="img/cat/artbox-nombre-animalitos.jpg" alt="Art Box con el nombre Federica en letras de yeso y animalitos para pintar" loading="lazy">
+          <img src="img/cat/artbox-nombre-dinos.jpg" alt="Art Box con el nombre Benjamín en letras de yeso y dinosaurios para pintar" loading="lazy">
+          <img src="img/cat/artbox-nombre-mar.jpg" alt="Art Box con el nombre Pili en letras de yeso, corazón, delfín y estrellas de mar" loading="lazy">
+        </div>
+        <div class="info"><span class="kicker" style="color:var(--oro)">Personalizada con su nombre</span><h3>Art Box con nombre</h3>
+          <p class="sub">Las letras de su nombre en yeso y un montón de figuritas para pintar a su manera. Un regalo que no tiene nadie más.</p>
+          <div class="ab-form">
+            <div><small>Elegí el motivo</small>
+              <div class="ab-op">
+                <label><input type="radio" name="ab-motivo" value="Animalitos" checked><span>Animalitos</span></label>
+                <label><input type="radio" name="ab-motivo" value="Dinosaurios"><span>Dinosaurios</span></label>
+                <label><input type="radio" name="ab-motivo" value="Mar"><span>Mar</span></label>
+              </div>
+            </div>
+            <input type="text" id="ab-nombre" maxlength="20" autocomplete="off" placeholder="¿Qué nombre lleva?" aria-label="Nombre para la Art Box">
+          </div>
+          <div class="fila"><span></span><a class="lo-quiero" id="ab-wa-nombre" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar precio</a></div></div>
+      </article>
+      <article class="prod sube">
+        <div class="slides">
+          <img src="img/cat/artbox-bichitos.jpg" alt="Art Box con una abeja y una mariposa de yeso, pinturas y pincel" loading="lazy">
+          <img src="img/cat/artbox-bichitos-2.jpg" alt="Art Box abierta con una mariposa y una vaquita de San Antonio de yeso" loading="lazy">
+        </div>
+        <div class="info"><h3>Bichitos</h3><p class="sub">Abeja, mariposa y vaquita de San Antonio: figuras grandes y fáciles de pintar.</p>
+          <div class="fila"><span class="ab-inc">Figuras grandes</span><a class="lo-quiero" data-ab="Art Box Bichitos" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar</a></div></div>
+      </article>
+      <article class="prod sube">
+        <div class="slides">
+          <img src="img/cat/artbox-autitos.jpg" alt="Autitos de yeso para pintar, con el mar de fondo" loading="lazy">
+          <img src="img/cat/artbox-autitos-2.jpg" alt="Tres autitos de yeso con pinturas y pincel" loading="lazy">
+        </div>
+        <div class="info"><h3>Autitos</h3><p class="sub">Autos de yeso grandes para pintar a su gusto: descapotable, clásico o deportivo.</p>
+          <div class="fila"><span class="ab-inc">Varios modelos</span><a class="lo-quiero" data-ab="Art Box Autitos" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar</a></div></div>
+      </article>
+      <article class="prod sube">
+        <div class="slides">
+          <img src="img/cat/artbox-aloha.jpg" alt="Art Box con personajes, flores y ananás de yeso para pintar" loading="lazy">
+          <img src="img/cat/artbox-aloha-2.jpg" alt="Art Box con figuras de yeso, pinturas y pincel" loading="lazy">
+        </div>
+        <div class="info"><h3>Aloha</h3><p class="sub">Personajes, flores y ananás con aire hawaiano, para llenar de color.</p>
+          <div class="fila"><span class="ab-inc">Caja llena de figuras</span><a class="lo-quiero" data-ab="Art Box Aloha" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar</a></div></div>
+      </article>
+      <article class="prod sube">
+        <div class="slides"><span class="etq">Edición especial</span>
+          <img src="img/cat/artbox-halloween.jpg" alt="Art Box Halloween con fantasma, murciélago, calavera y calabaza de yeso" loading="lazy">
+          <img src="img/cat/artbox-halloween-figuras.jpg" alt="Figuras de yeso de Halloween: calabaza con sombrero, fantasma, calavera y murciélago" loading="lazy">
+        </div>
+        <div class="info"><h3>Halloween</h3><p class="sub">Fantasma, murciélago, calavera y calabaza para pintar y decorar.</p>
+          <div class="fila"><span class="ab-inc">4 figuras</span><a class="lo-quiero" data-ab="Art Box Halloween" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar</a></div></div>
+      </article>
+    </div>
+
+    <div class="extras">
+      <div class="extra sube"><b>🧠</b><strong>Desarrollo creativo</strong><p>Fomenta la imaginación y la expresión artística de los niños.</p></div>
+      <div class="extra sube"><b>✋</b><strong>Habilidad motriz fina</strong><p>Ayuda a mejorar la coordinación mano-ojo y la destreza al pintar.</p></div>
+      <div class="extra sube"><b>😊</b><strong>Diversión garantizada</strong><p>Actividad entretenida para hacer solo o en familia.</p></div>
+    </div>
+    <p class="nota-cat">¿Buscás otro motivo o querés llevar varias? <a id="ab-wa-otro" href="#" target="_blank" rel="noopener">Escribinos por WhatsApp</a>.</p>
   </div>
 </section>
 <nav class="navpie"><div class="wrap">
@@ -1368,6 +1480,20 @@ document.getElementById('wa-oficio').href = WA + encodeURIComponent('Hola Huella
 document.getElementById('wa-hermanos').href = WA + encodeURIComponent('Hola Huellas! 🤍 Me interesa el cuadro compartido para hermanos ($5.590). ¿Qué días tenés disponibles?');
 elegirEdad(0);
 document.fonts && document.fonts.ready.then(moverInd);
+
+/* Art Box: cada botón arma su mensaje de WhatsApp */
+document.querySelectorAll('[data-ab]').forEach(a => a.href = WA + encodeURIComponent('Hola Huellas! 🎨 Me interesa la ' + a.dataset.ab + '. ¿Qué precio tiene?'));
+document.getElementById('ab-wa-otro').href = WA + encodeURIComponent('Hola Huellas! 🎨 Quiero consultar por las Art Box.');
+{
+  const nom = document.getElementById('ab-nombre'), bot = document.getElementById('ab-wa-nombre');
+  const armar = () => {
+    const m = document.querySelector('[name="ab-motivo"]:checked').value, n = nom.value.trim();
+    bot.href = WA + encodeURIComponent('Hola Huellas! 🎨 Me interesa la Art Box con nombre, motivo ' + m + (n ? ', para ' + n : '') + '. ¿Qué precio tiene?');
+  };
+  nom.addEventListener('input', armar);
+  document.querySelectorAll('[name="ab-motivo"]').forEach(r => r.addEventListener('change', armar));
+  armar();
+}
 
 /* fotos de cada producto que se van turnando; las del catálogo se filtran por edad (data-e) */
 document.querySelectorAll('.slides').forEach((sl, n) => {
