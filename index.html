@@ -242,6 +242,14 @@ header>*{pointer-events:auto}
 .ab-dos{font-size:.92rem;color:#AFC0CB;margin-top:6px}
 .ab-sec .fuego span{font-size:1.5rem}
 .ab-inc{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--celeste-hondo);line-height:1.3}
+.prod.ab-ancha{grid-column:1/-1;flex-direction:row;background:var(--celeste);color:#fff}
+.prod.ab-ancha .slides{aspect-ratio:auto;width:42%;min-height:400px}
+.prod.ab-ancha .info{padding:40px 36px;justify-content:center}
+.prod.ab-ancha h3{font-size:clamp(2.2rem,3.4vw,3.2rem)}
+.prod.ab-ancha .sub{color:#EAF6FB;font-size:1.08rem;min-height:0;max-width:52ch}
+.prod.ab-ancha .ab-inc{color:#fff}
+.prod.ab-ancha .lo-quiero{background:#fff;color:var(--tinta)}
+@media(max-width:680px){.prod.ab-ancha{flex-direction:column}.prod.ab-ancha .slides{width:100%;min-height:0;aspect-ratio:4/5}.prod.ab-ancha .info{padding:26px 24px}}
 .ab-sec .extras{grid-template-columns:repeat(3,1fr)}
 @media(max-width:820px){.ab-top{grid-template-columns:1fr}.ab-foto{max-width:300px;margin:0 auto}}
 @media(max-width:680px){.ab-sec .extras{grid-template-columns:1fr}}
@@ -1080,6 +1088,17 @@ header>*{pointer-events:auto}
           <span class="ab-inc">4 figuras</span>
           <div class="fila"><span class="precio"><small>$</small><b>790</b></span><a class="lo-quiero" data-ab="Art Box Halloween" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Lo quiero</a></div></div>
       </article>
+      <article class="prod ab-ancha sube">
+        <div class="slides"><span class="etq">Una para cada invitado</span>
+          <img src="img/cat/artbox-sorpresita-fantasma.jpg" alt="Sorpresita de cumple: fantasma de yeso con tres pinturas en bolsita" loading="lazy">
+          <img src="img/cat/artbox-sorpresita-calabaza.jpg" alt="Sorpresita de cumple: calabaza de yeso con tres pinturas en bolsita" loading="lazy">
+          <img src="img/cat/artbox-sorpresita-calavera.jpg" alt="Sorpresita de cumple: calavera de yeso con tres pinturas en bolsita" loading="lazy">
+        </div>
+        <div class="info"><span class="kicker" style="color:#fff">🎉 Para el cumple</span><h3>Sorpresitas de cumple</h3>
+          <p class="sub">Una figura de yeso con sus pinturas, en bolsita individual: cada invitado se lleva la suya para pintar en casa. Consultanos por las figuras para la temática de tu cumple.</p>
+          <span class="ab-inc">Figura + 3 pinturas</span>
+          <div class="fila"><span></span><a class="lo-quiero" id="ab-wa-sorp" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar precio</a></div></div>
+      </article>
     </div>
 
     <div class="extras">
@@ -1497,6 +1516,7 @@ document.fonts && document.fonts.ready.then(moverInd);
 
 /* Art Box: cada botón arma su mensaje de WhatsApp */
 document.querySelectorAll('[data-ab]').forEach(a => a.href = WA + encodeURIComponent('Hola Huellas! 🎨 Quiero la ' + a.dataset.ab + ' ($790).'));
+document.getElementById('ab-wa-sorp').href = WA + encodeURIComponent('Hola Huellas! 🎉 Quiero consultar por las Sorpresitas de cumple. ¿Qué precio tienen?');
 document.getElementById('ab-wa-otro').href = WA + encodeURIComponent('Hola Huellas! 🎨 Quiero consultar por las Art Box.');
 {
   const nom = document.getElementById('ab-nombre'), bot = document.getElementById('ab-wa-nombre');
