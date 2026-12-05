@@ -1021,7 +1021,7 @@ header>*{pointer-events:auto}
 
     <div class="productos">
       <article class="prod estrella sube">
-        <div class="fuego"><div><span>25%</span>off de<br>lanzamiento</div></div>
+        <div class="fuego"><div><span>25%</span>off llevando<br>2 o más</div></div>
         <div class="slides"><span class="etq">Animalitos · Dinosaurios · Mar</span>
           <img src="img/cat/artbox-nombre-animalitos.jpg" alt="Art Box con el nombre Federica en letras de yeso y animalitos para pintar" loading="lazy">
           <img src="img/cat/artbox-nombre-dinos.jpg" alt="Art Box con el nombre Benjamín en letras de yeso y dinosaurios para pintar" loading="lazy">
@@ -1043,8 +1043,8 @@ header>*{pointer-events:auto}
             </div>
             <input type="text" id="ab-nombre" maxlength="20" autocomplete="off" placeholder="¿Qué nombre lleva?" aria-label="Nombre para la Art Box">
           </div>
-          <div class="fila"><span><s class="ab-antes">$690</s><span class="precio"><small>$</small><b>518</b></span></span><a class="lo-quiero" id="ab-wa-nombre" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Lo quiero</a></div>
-          <p class="ab-dos">Llevando dos o más, +10% off.</p></div>
+          <div class="fila"><span class="precio"><small>$</small><b>790</b></span><a class="lo-quiero" id="ab-wa-nombre" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Lo quiero</a></div>
+          <p class="ab-dos">Con la compra de 2 o más, 25% de descuento.</p></div>
       </article>
       <article class="prod sube">
         <div class="slides">
@@ -1500,7 +1500,7 @@ document.getElementById('ab-wa-otro').href = WA + encodeURIComponent('Hola Huell
   const nom = document.getElementById('ab-nombre'), bot = document.getElementById('ab-wa-nombre');
   const armar = () => {
     const m = document.querySelector('[name="ab-motivo"]:checked').value, n = nom.value.trim();
-    bot.href = WA + encodeURIComponent('Hola Huellas! 🎨 Quiero la Art Box Mediana con nombre ($518), motivo ' + m + (n ? ', para ' + n : '') + '.');
+    bot.href = WA + encodeURIComponent('Hola Huellas! 🎨 Quiero la Art Box Mediana con nombre ($790), motivo ' + m + (n ? ', para ' + n : '') + '.');
   };
   nom.addEventListener('input', armar);
   document.querySelectorAll('[name="ab-motivo"]').forEach(r => r.addEventListener('change', armar));
